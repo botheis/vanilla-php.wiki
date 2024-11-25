@@ -8,3 +8,5 @@ I'm aware this framework probably present security flaws in different way! Unles
 I love Laravel framework, Vanilla-php finds its roots on Laravel. But what I don't want, is a big quantity of objects and mechanism available but not used. The less we have tools, the more the must be efficient.
 
 > Keep it simple!
+
+[Go to Overview](https://github.com/botheis/vanilla-php/wiki/Overview)
