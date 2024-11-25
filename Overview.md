@@ -14,6 +14,9 @@ The routes can
 ## The workflow can be altered thanks to Middlewares
 The middlewares gives to the developer the opportunity to launch tests before the page execution and ensure initials conditions are validated.
 
+## Generate (simple) sql request for you
+The model gives the dev the possibility to query the database, without directly forging the request.
+
 ## We can create structured Views tree
 
 - We have the possibility to render views
