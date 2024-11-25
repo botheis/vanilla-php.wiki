@@ -13,3 +13,13 @@ The routes can
 
 ## The workflow can be altered thanks to Middlewares
 The middlewares gives to the developer the opportunity to launch tests before the page execution and ensure initials conditions are validated.
+
+## We can create structured Views tree
+
+- We have the possibility to render views
+- To render partial views inside views
+- Use metadatas to performs some replacements:
+  - @csrf : add a input hidden containing csrf information.
+  - @render(view.name) to simplify the importation of partial views
+  - @pagination to allow the user to have some mimimal pagination items displayed on the page
+  - @data(path.to.key) allows access to the databag.
