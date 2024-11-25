@@ -3,10 +3,13 @@ Vanilla-php is a lightweight MVC php framework. It means it has less behaviors t
 # Overview of what this framework can do
 
 ## This Framework can use customized routes:
-* Filter on the method
-* URIs rewriting hiding variables names
+The routes can
+* Requests can be filtered on the method used for the request
+* URIs rewriting hiding variables names : use path style uris
 * URIs handle mandatory parameters
 * URIs handle optional parameters
-* Routes handle personalized Middlewares
+* Routes handle Middlewares
 * Launch personalized callable on matching routes
-* 
+
+## The workflow can be altered thanks to Middlewares
+The middlewares gives to the developer the opportunity to launch tests before the page execution and ensure initials conditions are validated.
